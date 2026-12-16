@@ -1,5 +1,5 @@
-# Maintainers
+<!-- Generated from https://github.com/prometheus/org-infra/blob/main/team-members.yaml; edit the catalog instead. -->
 
-* Ben Kochie <superq@gmail.com> @SuperQ
 * Kemal Akkoyun <kakkoyun@gmail.com> @kakkoyun
-* Laura Guggenmos <guggenmos@dfn-cert.de> @slrtbtfs
+* Laura Guggenmos @slrtbtfs
+* Ben Kochie <superq@gmail.com> @superq
